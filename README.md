@@ -35,13 +35,9 @@
 
 # 🏆 Competitive Programming:
 
-**700+ problems solved across coding platforms | 80+ contests participated in**
-
 [![LeetCode](https://img.shields.io/badge/LeetCode-Knight-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/RohanBabhale/)
 [![Codeforces](https://img.shields.io/badge/Codeforces-Specialist-03A89E?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/RohanBabhale)
 [![CodeChef](https://img.shields.io/badge/CodeChef-4%20Star-684273?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/rohanbabhale)
-
-I regularly practice problem-solving and maintain an archive of accepted solutions. I also built **SolveSync**, a browser extension for automating solution archiving to GitHub.
 
 [View my detailed coding statistics on Codolio](https://codolio.com/profile/rohanbabhale)
 
